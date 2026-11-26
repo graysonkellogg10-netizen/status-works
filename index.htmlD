@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Status Works | Discord Bot</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #080d1c;
+      color: #f4f7ff;
+      line-height: 1.7;
+    }
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #202b45;
+    }
+    .logo { font-size: 24px; font-weight: bold; color: #36a8ff; }
+    nav a {
+      color: #c8d5eb;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: radial-gradient(ellipse at top, #12356a, #080d1c 65%);
+    }
+    .hero h1 { font-size: 52px; margin-bottom: 10px; }
+    .hero h1 span { color: #299cff; }
+    .hero p { color: #b7c5df; max-width: 600px; margin: auto; }
+    .button {
+      display: inline-block;
+      margin: 25px 8px 0;
+      padding: 12px 24px;
+      border-radius: 8px;
+      background: #1678ed;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .secondary { background: #202e49; }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 55px 24px;
+    }
+    h2 { color: #42aaff; }
+    .card {
+      background: #111b30;
+      padding: 24px;
+      border: 1px solid #263858;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #202b45;
+      color: #8495b3;
+    }
+    footer a { color: #42aaff; margin: 0 10px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">STATUS WORKS</div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#terms">Terms</a>
+    <a href="#privacy">Privacy</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>STATUS <span>WORKS</span></h1>
+  <p>
+    A smarter way to manage Discord applications.
+    Display application availability, customize announcements,
+    and keep your community informed.
+  </p>
+  <a class="button" href="#features">Explore Features</a>
+  <a class="button secondary" href="#terms">Terms of Service</a>
+</div>
+
+<section id="features">
+  <h2>What is Status Works?</h2>
+  <div class="card">
+    <h3>Application Status Management</h3>
+    Easily display which applications are open or closed.
+  </div>
+  <div class="card">
+    <h3>Custom Announcements</h3>
+    Customize the messages your community sees.
+  </div>
+  <div class="card">
+    <h3>Simple Server Management</h3>
+    Manage application statuses with Discord commands
+    and authorized roles.
+  </div>
+</section>
+
+<section id="terms">
+  <h2>Terms of Service</h2>
+  <p><strong>Last Updated: November 26, 2026</strong></p>
+  <div class="card">
+    <h3>1. Using Status Works</h3>
+    By using Status Works, you agree to use the bot responsibly
+    and follow Discord's Terms of Service.
+    <h3>2. Acceptable Use</h3>
+    You may not abuse, disrupt, exploit, or use the bot for
+    unlawful or harmful activities.
+    <h3>3. Server Administrators</h3>
+    Server administrators are responsible for managing
+    permissions, roles, and bot settings in their servers.
+    <h3>4. Availability</h3>
+    We do not guarantee uninterrupted service. Features may
+    change or become unavailable.
+    <h3>5. Changes</h3>
+    These terms may be updated occasionally.
+    <h3>6. Contact</h3>
+    Contact: ADD YOUR SUPPORT EMAIL OR DISCORD LINK
+  </div>
+</section>
+
+<section id="privacy">
+  <h2>Privacy Policy</h2>
+  <p><strong>Last Updated: November 26, 2026</strong></p>
+  <div class="card">
+    <h3>1. Information We May Store</h3>
+    Status Works may store Discord server IDs, channel IDs,
+    announcement message IDs, application names, application
+    statuses, and custom message settings.
+    <h3>2. How Information Is Used</h3>
+    This information is used to provide application status
+    features and update announcements.
+    <h3>3. Sharing</h3>
+    We do not sell personal information. Information may be
+    processed by the hosting and service providers needed
+    to operate the bot.
+    <h3>4. Data Removal</h3>
+    Contact us to ask about removing stored server settings.
+    <h3>5. Contact</h3>
+    Contact: ADD YOUR SUPPORT EMAIL OR DISCORD LINK
+  </div>
+</section>
+
+<footer>
+  © 2026 Status Works. All rights reserved.
+  <p>
+    <a href="#terms">Terms of Service</a>
+    <a href="#privacy">Privacy Policy</a>
+  </p>
+</footer>
+
+</body>
+</html>
